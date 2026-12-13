@@ -46,4 +46,4 @@ Projeto de grupo da unidade curricular de Bases de Dados, Instituto Superior Té
 | Entrega | Âmbito | Classificação |
 | --- | --- | --- |
 | **[E1 — Modelação](./entrega-1/entrega-bd-01-05.pdf)** | Modelo Entidade–Associação, esquema relacional e restrições de integridade. | **16,9/20** |
-| **E2** | Implementação em PostgreSQL, carregamento de dados, API REST e análise SQL/OLAP. | **18,2/20** |
+| **[E2 — Implementação](./entrega-2/)** | Implementação em PostgreSQL, carregamento de dados, API REST em Flask e análise SQL/OLAP. | **18,2/20** |
