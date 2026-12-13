@@ -6,6 +6,12 @@ Sistema académico para consultar voos, comprar bilhetes e atribuir assentos no 
 
 Uma companhia aérea precisa de manter os dados de voos, vendas e assentos coerentes ao longo de toda a reserva. Por exemplo, no check-in, um assento pode estar disponível e ainda assim ser inválido para o bilhete: tem de pertencer ao avião do voo e corresponder à classe comprada.
 
+## Modelo de dados
+
+O modelo representa a operação de uma companhia aérea, desde o planeamento dos voos até à venda de bilhetes e ao check-in. Cada bilhete associa uma venda a um voo e a uma classe. No check-in, o bilhete passa a ter um assento atribuído.
+
+![Modelo Entidade–Associação do sistema de aviação](./modelo-entidade-associacao.jpg)
+
 ## Regras de negócio na base de dados
 
 A implementação em PostgreSQL usa três *triggers* para aplicar as seguintes regras:
